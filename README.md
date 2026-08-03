@@ -8,7 +8,7 @@ I build dashboards that change decisions — not decks that get shelved.
 ---
 
 ### 👩‍💻 About Me
-B.Com student with hands-on experience across 4 end-to-end analytics projects — each one built around a real business question, not just a technical exercise.
+B.Com student with hands-on experience across 5 end-to-end analytics projects — each one built around a real business question, not just a technical exercise.
 
 Currently a **Business Analyst (Analyst Club)**, mentored by an ex-Bain & Company consultant. I've run 20+ consulting engagements: stakeholder discovery, MECE-based problem solving, and BRD/SRD/FRD documentation — translating messy requirements into dashboards a non-technical stakeholder can actually act on.
 
