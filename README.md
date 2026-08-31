@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Jiya Verma 👋</h1>
-<h3 align="center">Aspiring Business Analyst | Turning Data Into Decisions with Power BI, SQL, Tableau & Excel</h3>
+<h3 align="center">Aspiring Business Analyst | AI-Driven Business Solutions | Power BI, SQL, Tableau, Excel</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jiyaverma-798089291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
@@ -10,11 +10,11 @@
 
 ### 🧭 About Me
 
-I build dashboards that change decisions, not decks that get shelved.
+I approach every dashboard as a business problem first and a tool second. Across 5 end-to-end analytics projects spanning Power BI, Tableau, SQL, and Excel, I apply structured problem-solving — MECE frameworks, hypothesis-driven analysis, and stakeholder discovery — to convert ambiguous business questions into decisions leadership can act on.
 
-Before finishing my B.Com degree, I completed 5 end-to-end analytics projects — each one built around a real business question — using Power BI, Tableau, SQL, and Excel. Over 6 months at **Analyst Club**, I ran 20+ consulting engagements: conducting stakeholder discovery sessions, writing BRD/SRD/FRD documents, and tracking findings through to dashboards that non-technical stakeholders could actually act on.
+At Analyst Club, I led 20+ consulting engagements over 6 months, authoring BRD/SRD/FRD documentation and translating stakeholder requirements into dashboards that were actually used, not shelved.
 
-I'm currently looking for **Business Analyst / Data Analyst** roles where analytics meets AI.
+I'm actively applying AI to how I work — from prompt engineering to workflow automation — and I'm looking for a Business Analyst / Data Analyst role where structured thinking meets AI-driven tooling.
 
 ---
 
@@ -35,6 +35,7 @@ I'm currently looking for **Business Analyst / Data Analyst** roles where analyt
 
 | Project | What it does | Tools |
 |---|---|---|
+| 🧠 [AI Impact on Jobs 2030](https://github.com/Jiyaverma687/AI-Impact-Jobs-2030-PowerBI) | Analyzes AI job displacement risk across 3,000 employees, 10 industries & 10 countries using 15+ DAX measures | Power BI, DAX |
 | 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 💰 [Profitability Analysis Dashboard](https://github.com/Jiyaverma687/Profitability-Analysis-Dashboard) | Visualizes item-level margin data across 100+ products & 15+ categories — lifted decision-making efficiency by 30% | Tableau |
 | 🧾 [Revenue & Customer Insights](https://github.com/Jiyaverma687/Revenue-Customer-Insights-SQL) | Queries 50K+ transactional records across 15+ categories to extract revenue insights | SQL |
@@ -50,7 +51,7 @@ I'm currently looking for **Business Analyst / Data Analyst** roles where analyt
 | Introduction to Strategy Consulting | BCG (Forage) | [Add your credential link] |
 | Data Analytics Job Simulation | Deloitte Australia (Forage) | [Add your credential link] |
 | AI For Business Leaders Bootcamp | Outskill | [Add your credential link] |
-| Diploma in Computer Applications (DCA) | — | [Add your credential link] |
+| Business Analyst Trainee Certificate | Analyst Club | [Add your credential link] |
 
 ---
 
