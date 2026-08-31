@@ -47,11 +47,11 @@ I'm actively applying AI to how I work — from prompt engineering to workflow a
 
 | Certificate | Issuer | Verify |
 |---|---|---|
-| McKinsey Forward Program | McKinsey & Company | [Add your credential link] |
-| Introduction to Strategy Consulting | BCG (Forage) | [Add your credential link] |
-| Data Analytics Job Simulation | Deloitte Australia (Forage) | [Add your credential link] |
-| AI For Business Leaders Bootcamp | Outskill | [Add your credential link] |
-| Business Analyst Trainee Certificate | Analyst Club | [Add your credential link] |
+| McKinsey Forward Program | McKinsey & Company | [View Certificate] (https://www.credly.com/earner/earned/share/bcb1b639-256b-4176-bb89-978ac522b8fe) |
+| Introduction to Strategy Consulting | BCG (Forage) | [View Certificate] (https://www.theforage.com/completion-certificates/SKZxezskWgmFjRvj9/4Rfzeut8gXmNwfxXv_SKZxezskWgmFjRvj9_69bea93d9cb059337c701a1d_1780769405986_completion_certificate.pdf)|
+| Data Analytics Job Simulation | Deloitte Australia (Forage) | [View Certificate] (https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_69bea93d9cb059337c701a1d_1779630827397_completion_certificate.pdf) |
+| AI For Business Leaders Bootcamp | Outskill | [View Certificate] (https://api.growthschool.io/certificate/356a28f2-cdf0-41e4-91fc-07079468d8f1/outskill)|
+| Business Analyst Trainee Certificate | Analyst Club | [View Certificate] (https://drive.google.com/file/d/1MhpqglY8K6QfJAA3TafRVwQTGMzGbOr0/view) |
 
 ---
 
