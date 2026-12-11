@@ -1,22 +1,24 @@
 <h1 align="center">Hi, I'm Jiya Verma 👋</h1>
-<h3 align="center">Aspiring Business Analyst | AI-Driven Business Solutions | Power BI, SQL, Tableau, Excel</h3>
+
+<h3 align="center">Founder, Luex | Aspiring Business Analyst | Power BI, SQL, Tableau, Excel</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jiyaverma-798089291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:jiya48967@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/jiyaverma-798089291"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat" alt="LinkedIn"></a>
+  <a href="mailto:jiya48967@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat" alt="Email"></a>
 </p>
 
 ---
 
 ### 🧭 About Me
 
-I approach every dashboard as a business problem first and a tool second. Across 5 end-to-end analytics projects spanning Power BI, Tableau, SQL, and Excel, I apply structured problem-solving — MECE frameworks, hypothesis-driven analysis, and stakeholder discovery — to convert ambiguous business questions into decisions leadership can act on.
+I'm the founder of **Luex**, a business analysis agency that turns sales data into clear decisions for startups and growing businesses. I approach every dashboard as a business problem first and a tool second: start with the decision, then work backwards to the data, the analysis and the visual.
 
-At Analyst Club, I led 20+ consulting engagements over 6 months, authoring BRD/SRD/FRD documentation and translating stakeholder requirements into dashboards that were actually used, not shelved.
+At Analyst Club, I worked through 20+ consulting cases, wrote BRD/SRD/FRD documentation, and translated stakeholder requirements into dashboards.
 
-I'm actively applying AI to how I work — from prompt engineering to workflow automation — and I'm looking for a Business Analyst / Data Analyst role where structured thinking meets AI-driven tooling.
+I'm looking for Business Analyst and Data Analyst roles where structured thinking meets AI-assisted tooling.
 
 ---
+
 
 ### 🛠️ Tools & Skills
 
@@ -27,7 +29,7 @@ I'm actively applying AI to how I work — from prompt engineering to workflow a
 ![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A?style=flat&logo=microsoftpowerpoint&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat&logo=openai&logoColor=white)
 
-**Core:** DAX · Data Modeling · MECE Frameworks · Hypothesis-Driven Problem Solving · Stakeholder Discovery · BRD/SRD/FRD Documentation · Prompt Engineering
+**Core:** DAX · Data Modeling · MECE Frameworks · Hypothesis-Driven Problem Solving · Stakeholder Discovery · BRD/SRD/FRD Documentation · Prompt Engineering 
 
 ---
 
@@ -35,6 +37,8 @@ I'm actively applying AI to how I work — from prompt engineering to workflow a
 
 | Project | What it does | Tools |
 |---|---|---|
+| Coffee Sales Insights Dashboard | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
+| NovaMart Executive Summary | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
 | 🧠 [AI Impact on Jobs 2030](https://github.com/Jiyaverma687/AI-Impact-Jobs-2030-PowerBI) | Analyzes AI job displacement risk across 3,000 employees, 10 industries & 10 countries using 15+ DAX measures | Power BI, DAX |
 | 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 💰 [Profitability Analysis Dashboard](https://github.com/Jiyaverma687/Profitability-Analysis-Dashboard) | Visualizes item-level margin data across 100+ products & 15+ categories — lifted decision-making efficiency by 30% | Tableau |
@@ -63,10 +67,11 @@ I'm actively applying AI to how I work — from prompt engineering to workflow a
 
 ---
 
-### 📫 Let's Connect
+### 📬 Let's Connect
 
-📍 Varanasi, Uttar Pradesh, India  
-✉️ jiya48967@gmail.com  
+🚀 Founder, Luex: a business analysis agency
+📍 Lucknow, Uttar Pradesh, India
+✉️ [jiya48967@gmail.com](mailto:jiya48967@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/jiyaverma-798089291)
 
-If you're hiring for an analyst role where business analytics meets AI — I'd love to talk.
+If you're hiring for an analyst role where business analytics meets AI, I'd love to talk.
