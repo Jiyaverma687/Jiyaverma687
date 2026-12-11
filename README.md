@@ -39,8 +39,8 @@ I'm looking for Business Analyst and Data Analyst roles where structured thinkin
 |---|---|---|
 | [Coffee Sales Insights Dashboard](https://github.com/Jiyaverma687/Coffee-Sales-Insights-PowerBI) | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
 | [NovaMart Executive Summary](https://github.com/Jiyaverma687/NovaMart-Executive-Summary) | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
-| 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 💰 [Profitability Analysis Dashboard](https://github.com/Jiyaverma687/Profitability-Analysis-Dashboard) | Visualizes item-level margin data across 100+ products & 15+ categories — lifted decision-making efficiency by 30% | Tableau |
+| 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 🧾 [Revenue & Customer Insights](https://github.com/Jiyaverma687/Revenue-Customer-Insights-SQL) | Queries 50K+ transactional records across 15+ categories to extract revenue insights | SQL |
 
 ---
@@ -64,19 +64,11 @@ I'm looking for Business Analyst and Data Analyst roles where structured thinkin
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jiyaverma687&show_icons=true&hide_title=true" height="150"/>
-</p>
-
----
-
 ### 📬 Let's Connect
 
-🚀 Founder, Luex: a business analysis agency
-📍 Lucknow, Uttar Pradesh, India
-✉️ [jiya48967@gmail.com](mailto:jiya48967@gmail.com)
+🚀 Founder, Luex: a business analysis agency<br>
+📍 Varanasi, Uttar Pradesh, India<br>
+✉️ [jiya48967@gmail.com](mailto:jiya48967@gmail.com)<br>
 🔗 [LinkedIn](https://www.linkedin.com/in/jiyaverma-798089291)
 
 If you're hiring for an analyst role where business analytics meets AI, I'd love to talk.
