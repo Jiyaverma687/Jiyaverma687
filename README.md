@@ -37,7 +37,7 @@ I'm looking for Business Analyst and Data Analyst roles where structured thinkin
 
 | Project | What it does | Tools |
 |---|---|---|
-| Coffee Sales Insights Dashboard | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
+| [Coffee Sales Insights Dashboard](https://github.com/Jiyaverma687/Coffee-Sales-Insights-PowerBI) | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
 | NovaMart Executive Summary | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
 | 🧠 [AI Impact on Jobs 2030](https://github.com/Jiyaverma687/AI-Impact-Jobs-2030-PowerBI) | Analyzes AI job displacement risk across 3,000 employees, 10 industries & 10 countries using 15+ DAX measures | Power BI, DAX |
 | 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
