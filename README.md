@@ -39,13 +39,18 @@ I'm looking for Business Analyst and Data Analyst roles where structured thinkin
 |---|---|---|
 | [Coffee Sales Insights Dashboard](https://github.com/Jiyaverma687/Coffee-Sales-Insights-PowerBI) | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
 | NovaMart Executive Summary | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
-| 🧠 [AI Impact on Jobs 2030](https://github.com/Jiyaverma687/AI-Impact-Jobs-2030-PowerBI) | Analyzes AI job displacement risk across 3,000 employees, 10 industries & 10 countries using 15+ DAX measures | Power BI, DAX |
 | 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 💰 [Profitability Analysis Dashboard](https://github.com/Jiyaverma687/Profitability-Analysis-Dashboard) | Visualizes item-level margin data across 100+ products & 15+ categories — lifted decision-making efficiency by 30% | Tableau |
 | 🧾 [Revenue & Customer Insights](https://github.com/Jiyaverma687/Revenue-Customer-Insights-SQL) | Queries 50K+ transactional records across 15+ categories to extract revenue insights | SQL |
-| 🧑‍💼 [HR Analytics Dashboard](https://github.com/Jiyaverma687/HR-Analytics-Dashboard) | Analyzes 1,470 employee records, surfacing a 16.12% attrition rate | Excel, Pivot Tables |
 
 ---
+
+### 📁 More Projects
+
+| Project | What I found | Tools |
+|---|---|---|
+| [AI Impact on Jobs 2030](https://github.com/Jiyaverma687/AI-Impact-Jobs-2030-PowerBI) | AI job displacement risk across 3,000 employees, 10 industries and 10 countries | Power BI, DAX |
+| [HR Analytics Dashboard](https://github.com/Jiyaverma687/HR-Analytics-Dashboard) | 1,470 employee records with a 16.12% attrition rate | Excel, Pivot Tables |
 
 ### 🎓 Certifications
 
