@@ -38,7 +38,7 @@ I'm looking for Business Analyst and Data Analyst roles where structured thinkin
 | Project | What it does | Tools |
 |---|---|---|
 | [Coffee Sales Insights Dashboard](https://github.com/Jiyaverma687/Coffee-Sales-Insights-PowerBI) | Two drinks bring in 46% of revenue; sales peak at 10 AM and 4 PM | Power BI |
-| NovaMart Executive Summary | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
+| [NovaMart Executive Summary](https://github.com/Jiyaverma687/NovaMart-Executive-Summary) | Margin is flat at ~43%, so volume is the growth lever; APAC drives ~42% of revenue | Power BI |
 | 🚗 [Automotive Sales Dashboard](https://github.com/Jiyaverma687/Automotive-Sales-PowerBI-Dashboard) | Tracks $9.6M in sales & 106K+ orders across 7 product lines with KPI monitoring | Power BI, DAX |
 | 💰 [Profitability Analysis Dashboard](https://github.com/Jiyaverma687/Profitability-Analysis-Dashboard) | Visualizes item-level margin data across 100+ products & 15+ categories — lifted decision-making efficiency by 30% | Tableau |
 | 🧾 [Revenue & Customer Insights](https://github.com/Jiyaverma687/Revenue-Customer-Insights-SQL) | Queries 50K+ transactional records across 15+ categories to extract revenue insights | SQL |
